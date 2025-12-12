@@ -1,0 +1,69 @@
+@import url('https://fonts.googleapis.com/css2?family=Bree+Serif&family=Caveat:wght@400;700&family=Lobster&family=Monoton&family=Open+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Playfair+Display+SC:ital,wght@0,400;0,700;1,700&family=Playfair+Display:ital,wght@0,400;0,700;1,700&family=Roboto:ital,wght@0,400;0,700;1,400;1,700&family=Source+Sans+Pro:ital,wght@0,400;0,700;1,700&family=Work+Sans:ital,wght@0,400;0,700;1,700&display=swap');
+
+.cricket-background {
+    background-image: url(https://i.pinimg.com/1200x/a2/c3/59/a2c35974ae3d71003e485098b3ac4e06.jpg);
+    background-size: cover;
+    height: 100vh;
+}
+
+.card1-cricket {
+    border-radius: 15px;
+    text-align: center;
+    background-color: white;
+    padding: 5px;
+    margin: 10px;
+}
+
+.cricket-heading {
+    font-family: "Roboto";
+    font-size: 29px;
+    font-weight: bold;
+
+}
+
+.cricket-paragraph {
+    font-family: "Roboto";
+    font-size: 20px;
+}
+
+.cricket-button {
+    text-align: center;
+    background-color: skyblue;
+    border-radius: 10px;
+    color: white;
+}
+
+.bg-container-india {
+    background-image: url(https://i.pinimg.com/1200x/1c/49/7f/1c497f99703e92389d77bc87f1e69d47.jpg);
+    background-size: cover;
+    height: 152vh;
+}
+
+.india-card1 {
+    background-color: white;
+    border-radius: 10px;
+    margin: 10px;
+    padding: 10px;
+}
+
+.card1-heading2 {
+    color: black;
+    font-family: "Roboto";
+    font-size: 29px;
+    font-weight: bold;
+}
+
+.india-image1 {
+    height: 160px;
+    width: 80px;
+    border-radius: 10px;
+}
+
+.heading-india {
+    text-align: center;
+    color: #e28743;
+    font-family: "teachers";
+    font-size: 39px;
+    font-weight: bold;
+    text-decoration: underline;
+}
